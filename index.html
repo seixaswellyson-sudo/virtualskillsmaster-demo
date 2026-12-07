@@ -1,0 +1,351 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Virtual Skills Master</title><meta name="description" content="Coaching sessions, courses and ready-to-use business templates from Virtual Skills Master."><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Sora&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet"><style>
+:root{--accent:#7c5cff;--bg:#0a0a0f;--bg2:#101018;--card:#14141d;--text:#f4f4f6;--muted:#9a9aa8;--radius:18px}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:'Inter',system-ui,sans-serif;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+h1,h2,h3,.brand{font-family:'Sora',sans-serif}
+::selection{background:var(--accent);color:#fff}
+nav{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:16px 28px;background:linear-gradient(180deg,rgba(255,255,255,.10),rgba(255,255,255,.03) 60%,rgba(10,10,15,.28));backdrop-filter:blur(20px) saturate(1.7);-webkit-backdrop-filter:blur(20px) saturate(1.7);border-bottom:1px solid rgba(255,255,255,.12);box-shadow:inset 0 1px 0 rgba(255,255,255,.16),0 10px 34px rgba(0,0,0,.28)}
+nav::after{content:'';position:absolute;left:0;right:0;bottom:-1px;height:1px;background:linear-gradient(90deg,transparent,rgba(124,92,255,0.45),transparent);opacity:.8}
+.brand{font-weight:800;font-size:1.05rem;letter-spacing:.2px}
+.brand span{color:var(--accent)}
+.nav-cta{background:var(--accent);color:#fff;text-decoration:none;font-weight:600;font-size:.85rem;padding:10px 18px;border-radius:999px;transition:transform .25s ease,box-shadow .25s ease}
+.nav-cta:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(124,92,255,0.45)}
+.hero{position:relative;min-height:92vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:120px 24px 80px;overflow:hidden}
+.blob{position:absolute;border-radius:50%;filter:blur(90px);opacity:.5;animation:float 12s ease-in-out infinite}
+.b1{width:420px;height:420px;background:rgba(124,92,255,0.35);top:-120px;left:-120px}
+.b2{width:360px;height:360px;background:rgba(124,92,255,0.22);bottom:-100px;right:-80px;animation-delay:-6s}
+@keyframes float{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(40px,30px) scale(1.08)}}
+.kicker{opacity:0;animation:fadein .9s ease .1s forwards;display:inline-block;font-size:.78rem;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);border:1px solid rgba(124,92,255,0.40);padding:8px 18px;border-radius:999px;margin-bottom:28px;background:rgba(124,92,255,0.08)}
+.hero h1{font-size:clamp(2.4rem,6vw,4.4rem);font-weight:800;line-height:1.08;max-width:900px}
+.hero h1 .grad{background:linear-gradient(120deg,var(--accent),#fff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero h1 .word{display:inline-block;margin-right:.26em;opacity:0;transform:translateY(24px) rotate(2deg);animation:rise .8s cubic-bezier(.2,.7,.2,1) forwards}
+.hero h1 .word:last-child{margin-right:0}
+@keyframes rise{to{opacity:1;transform:translateY(0) rotate(0)}}
+.hero p{margin-top:22px;color:var(--muted);font-size:1.08rem;max-width:560px;line-height:1.65;opacity:0;animation:fadein 1s ease .7s forwards}
+@keyframes fadein{to{opacity:1}}
+.hero-cta{margin-top:38px;display:flex;gap:14px;flex-wrap:wrap;justify-content:center;opacity:0;animation:fadein 1s ease .95s forwards}
+.btn-primary{background:var(--accent);color:#fff;text-decoration:none;font-weight:700;padding:15px 34px;border-radius:999px;font-size:.98rem;transition:transform .25s ease,box-shadow .25s ease}
+.btn-primary:hover{transform:translateY(-3px) scale(1.02);box-shadow:0 14px 34px rgba(124,92,255,0.50)}
+.btn-ghost{border:1px solid rgba(255,255,255,.16);color:var(--text);text-decoration:none;font-weight:600;padding:15px 30px;border-radius:999px;font-size:.98rem;transition:border-color .25s,background .25s}
+.btn-ghost:hover{border-color:rgba(124,92,255,0.60);background:rgba(124,92,255,0.08)}
+section{padding:120px 24px}
+.wrap{max-width:1120px;margin:0 auto}
+.sec-head{text-align:center;margin-bottom:56px}
+.sec-head .tag{color:var(--accent);font-weight:600;font-size:.8rem;letter-spacing:.2em;text-transform:uppercase}
+.sec-head h2{font-size:clamp(1.8rem,4vw,2.6rem);font-weight:800;margin-top:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:26px}
+.card{background:var(--card);border:1px solid rgba(255,255,255,.06);border-radius:var(--radius);overflow:hidden;transition:transform .35s cubic-bezier(.2,.7,.2,1),border-color .35s,box-shadow .35s;opacity:0;transform:translateY(30px)}
+.card.in{opacity:1;transform:translateY(0)}
+.card:hover{transform:translateY(-8px);border-color:rgba(124,92,255,0.45);box-shadow:0 22px 44px rgba(0,0,0,.5)}
+.card .imgw{aspect-ratio:4/3;overflow:hidden;background:var(--bg2);position:relative}.card .pz{position:absolute;inset:-8% 0;will-change:transform}
+.card img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease;pointer-events:none}
+.card:hover img{transform:scale(1.06)}
+.card .body{padding:20px 22px 24px}
+.card h3{font-size:1.02rem;font-weight:700;line-height:1.35;min-height:2.6em}
+.price{color:var(--accent);font-weight:800;font-size:1.15rem;margin:12px 0 16px}
+.card .get{display:inline-block;width:100%;text-align:center;background:transparent;border:1px solid rgba(124,92,255,0.55);color:var(--text);text-decoration:none;font-weight:600;font-size:.9rem;padding:12px;border-radius:12px;transition:background .25s,color .25s}
+.card .get:hover{background:var(--accent);color:#fff}
+.about{background:var(--bg2);border-top:1px solid rgba(255,255,255,.05);border-bottom:1px solid rgba(255,255,255,.05)}
+.about .wrap{max-width:760px;text-align:center}
+.about p{color:var(--muted);line-height:1.8;font-size:1.05rem;margin-top:20px}
+.cta-band{text-align:center;padding:110px 24px}
+.cta-band h2{font-size:clamp(2rem,5vw,3.2rem);font-weight:800;max-width:760px;margin:0 auto}
+.cta-band p{color:var(--muted);margin:20px auto 36px;max-width:520px;line-height:1.7}
+footer{padding:40px 24px 90px;text-align:center;color:var(--muted);font-size:.85rem;border-top:1px solid rgba(255,255,255,.05)}
+.fab{position:fixed;right:22px;bottom:22px;z-index:60;width:58px;height:58px;border-radius:50%;background:var(--accent);display:flex;align-items:center;justify-content:center;box-shadow:0 10px 28px rgba(124,92,255,0.55);transition:transform .25s ease;text-decoration:none}
+.fab:hover{transform:scale(1.1)}
+.fab svg{width:26px;height:26px;fill:#fff}
+.badge{position:fixed;left:14px;bottom:14px;z-index:60;font-size:.68rem;font-weight:600;letter-spacing:.04em;color:rgba(255,255,255,.55);background:rgba(10,10,15,.72);border:1px solid rgba(255,255,255,.12);padding:7px 12px;border-radius:8px;backdrop-filter:blur(8px);pointer-events:none}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+.nav-cta,.btn-primary,.btn-ghost,.card .get{min-height:44px;display:inline-flex;align-items:center;justify-content:center}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms !important;animation-iteration-count:1 !important;transition-duration:.01ms !important;scroll-behavior:auto !important}}
+.burger{display:flex;flex-direction:column;gap:5px;background:none;border:0;cursor:pointer;padding:10px;z-index:80}
+.burger span{display:block;width:22px;height:2px;background:var(--text);border-radius:2px;transition:transform .35s cubic-bezier(.2,.7,.2,1),opacity .25s}
+body.menu-open .burger span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+body.menu-open .burger span:nth-child(2){opacity:0}
+body.menu-open .burger span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+body.menu-open nav{z-index:80}
+.moverlay{position:fixed;inset:0;z-index:70;background:rgba(8,8,13,.92);backdrop-filter:blur(22px);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;opacity:0;pointer-events:none;transition:opacity .4s ease}
+body.menu-open .moverlay{opacity:1;pointer-events:auto}
+.moverlay a{font-family:'Sora',sans-serif;font-weight:800;font-size:clamp(1.9rem,7vw,3.1rem);color:var(--text);text-decoration:none;padding:10px 18px;opacity:0;transform:translateY(26px);transition:opacity .5s ease,transform .5s cubic-bezier(.2,.7,.2,1),color .25s}
+.moverlay a:hover{color:var(--accent)}
+body.menu-open .moverlay a{opacity:1;transform:translateY(0)}
+body.menu-open .moverlay a:nth-child(1){transition-delay:.08s}body.menu-open .moverlay a:nth-child(2){transition-delay:.16s}body.menu-open .moverlay a:nth-child(3){transition-delay:.24s}body.menu-open .moverlay a:nth-child(4){transition-delay:.32s}
+.cur-d,.cur-r{position:fixed;top:0;left:0;z-index:90;pointer-events:none;border-radius:50%;display:none}
+.cur-d{width:8px;height:8px;background:var(--accent)}
+.cur-r{width:38px;height:38px;border:1.5px solid rgba(124,92,255,0.60);transition:width .25s,height .25s,border-color .25s}
+body.cur-big .cur-r{width:64px;height:64px;border-color:var(--accent)}
+@media(hover:hover) and (pointer:fine){body{cursor:none}a,button,.card{cursor:none}.cur-d,.cur-r{display:block}}
+@media(max-width:640px){.hero{min-height:86vh}.card h3{min-height:0}}
+</style></head><body><nav><div class="brand">Virtual <span>Skills Master</span></div><div style="display:flex;align-items:center;gap:14px"><a class="nav-cta" href="https://payhip.com/VirtualSkillsMaster/" target="_blank" rel="noopener">Visit store</a><button class="burger" aria-label="Menu" onclick="document.body.classList.toggle('menu-open')"><span></span><span></span><span></span></button></div></nav><div class="moverlay"><a href="#products" onclick="document.body.classList.remove('menu-open')">Products</a><a href="#about" onclick="document.body.classList.remove('menu-open')">About</a><a href="https://payhip.com/VirtualSkillsMaster" target="_blank" rel="noopener">Contact</a><a href="https://payhip.com/VirtualSkillsMaster/" target="_blank" rel="noopener">Visit store</a></div><div class="cur-d"></div><div class="cur-r"></div><link href='https://fonts.googleapis.com/css2?family=Anton&family=Inter+Tight:wght@400;700&display=swap' rel='stylesheet'><section class="hrh-root" id="hrhRoot" style="--hrh-bg:#7c5cff;--hrh-fg:#f7f3ee" aria-label="Welcome to Virtual Skills Master"><style>
+.hrh-root{position:relative}
+.hrh-root img{max-width:none;display:block}
+.hrh-stage{position:sticky;top:0;overflow:hidden;color:var(--hrh-fg);background:var(--hrh-bg);--hrh-g:clamp(16px,2.2vw,32px);font-family:'Inter Tight',ui-sans-serif,system-ui,sans-serif}
+.hrh-view{position:absolute;inset:0;perspective-origin:50% 50%}
+.hrh-scene{position:absolute;left:50%;top:50%;width:0;height:0;transform-style:preserve-3d}
+.hrh-screw,.hrh-group{position:absolute;left:0;top:0;width:0;height:0;transform-style:preserve-3d}
+.hrh-slice{position:absolute;left:0;top:0;transform-origin:0 0;background-repeat:no-repeat;backface-visibility:hidden}
+.hrh-line{position:absolute;left:0;top:0;white-space:nowrap;font-family:Anton,Impact,'Arial Narrow',sans-serif;font-weight:400;line-height:1;letter-spacing:-.005em;text-transform:uppercase;margin:0;font-size:clamp(30px,10vw,72px)}
+.hrh-ch{display:inline-block}
+.hrh-port{position:absolute;left:0;top:0;overflow:hidden;background:#1c1c1c}
+.hrh-root[data-ready=true] .hrh-ch{animation:hrh-rise .7s cubic-bezier(.2,.75,.2,1) both}
+.hrh-root[data-ready=true] .hrh-port{animation:hrh-port .8s cubic-bezier(.2,.75,.2,1) .15s both}
+.hrh-port img{width:100%;height:100%;object-fit:cover}
+.hrh-root[data-ready=true] .hrh-fade{animation:hrh-fade .7s ease-out .25s both}
+.hrh-foot{position:absolute;left:0;right:0;bottom:0;z-index:4;display:flex;align-items:flex-end;justify-content:space-between;gap:24px;padding:var(--hrh-g)}
+.hrh-bio{margin:0;max-width:24em;font-size:clamp(14px,1.3vw,19px);font-weight:600;line-height:1.22;letter-spacing:-.01em}
+.hrh-hint{font-size:13px;font-weight:700;letter-spacing:.02em;text-transform:uppercase;line-height:1;white-space:nowrap}
+.hrh-count{position:absolute;left:0;top:0;z-index:3;font-size:13px;font-weight:700;letter-spacing:.02em;text-transform:uppercase;line-height:1;white-space:nowrap}
+.hrh-grid{position:absolute;inset:0;z-index:5;pointer-events:none}
+.hrh-card{position:absolute;left:0;top:0;opacity:0}
+.hrh-card-img{position:relative;overflow:hidden;background:#181820}
+.hrh-card-img img{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover}
+.hrh-cap{display:flex;justify-content:space-between;padding-top:10px;font-size:12px;font-weight:700;letter-spacing:.03em;text-transform:uppercase;line-height:1}
+@keyframes hrh-rise{from{transform:translateY(60%);filter:blur(12px);opacity:0}60%{opacity:1}to{transform:none;filter:blur(0);opacity:1}}
+@keyframes hrh-port{from{clip-path:inset(0 0 100% 0);filter:blur(8px)}to{clip-path:inset(0 0 0 0);filter:blur(0)}}
+@keyframes hrh-fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.hrh-root[data-ready=true] .hrh-ch,.hrh-root[data-ready=true] .hrh-port,.hrh-root[data-ready=true] .hrh-fade{animation:none}}
+</style><div class="hrh-stage" id="hrhStage" style="height:100svh;width:100%"><div class="hrh-view" id="hrhView"><div class="hrh-scene"><h1 class="hrh-line" id="hrhL1" aria-label="Welcome to Virtual Skills Master"><span data-lead="" style="display:inline-block"><span class="hrh-ch" style="animation-delay:0.020s">W</span><span class="hrh-ch" style="animation-delay:0.042s">e</span><span class="hrh-ch" style="animation-delay:0.064s">l</span><span class="hrh-ch" style="animation-delay:0.086s">c</span><span class="hrh-ch" style="animation-delay:0.108s">o</span><span class="hrh-ch" style="animation-delay:0.130s">m</span><span class="hrh-ch" style="animation-delay:0.152s">e</span><span class="hrh-ch" style="animation-delay:0.174s"><span style="display:inline-block;width:.12em"></span></span></span><span class="hrh-ch" style="animation-delay:0.196s">t</span><span class="hrh-ch" style="animation-delay:0.218s">o</span></h1><div class="hrh-port" id="hrhPort"><img src="https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j1ir5bc2bv41m74s611npf18m6c.png" alt="Virtual Skills Master" draggable="false"></div><div class="hrh-line" id="hrhL2" aria-hidden="true"><span class="hrh-ch" style="animation-delay:0.100s">V</span><span class="hrh-ch" style="animation-delay:0.122s">i</span><span class="hrh-ch" style="animation-delay:0.144s">r</span><span class="hrh-ch" style="animation-delay:0.166s">t</span><span class="hrh-ch" style="animation-delay:0.188s">u</span><span class="hrh-ch" style="animation-delay:0.210s">a</span><span class="hrh-ch" style="animation-delay:0.232s">l</span><span class="hrh-ch" style="animation-delay:0.254s"><span style="display:inline-block;width:.12em"></span></span><span class="hrh-ch" style="animation-delay:0.276s">S</span><span class="hrh-ch" style="animation-delay:0.298s">k</span><span class="hrh-ch" style="animation-delay:0.320s">i</span><span class="hrh-ch" style="animation-delay:0.342s">l</span><span class="hrh-ch" style="animation-delay:0.364s">l</span><span class="hrh-ch" style="animation-delay:0.386s">s</span><span class="hrh-ch" style="animation-delay:0.408s"><span style="display:inline-block;width:.12em"></span></span><span class="hrh-ch" style="animation-delay:0.430s">M</span><span class="hrh-ch" style="animation-delay:0.452s">a</span><span class="hrh-ch" style="animation-delay:0.474s">s</span><span class="hrh-ch" style="animation-delay:0.496s">t</span><span class="hrh-ch" style="animation-delay:0.518s">e</span><span class="hrh-ch" style="animation-delay:0.540s">r</span></div><div class="hrh-group" id="hrhGroup" style="visibility:hidden"><div class="hrh-screw" id="hrhScrew"><div class="hrh-slice" style="background-image:url('https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j5uk4brm1ond1cv21u7i1msk1bts15.png')"></div><div class="hrh-slice" style="background-image:url('https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j5uk4brm1ond1cv21u7i1msk1bts15.png')"></div><div class="hrh-slice" style="background-image:url('https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j5uk4brm1ond1cv21u7i1msk1bts15.png')"></div><div class="hrh-slice" style="background-image:url('https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j5uk4brm1ond1cv21u7i1msk1bts15.png')"></div><div class="hrh-slice" style="background-image:url('https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j5uk4brm1ond1cv21u7i1msk1bts15.png')"></div><div class="hrh-slice" style="background-image:url('https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j5uk4brm1ond1cv21u7i1msk1bts15.png')"></div><div class="hrh-slice" style="background-image:url('https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j5uk4brm1ond1cv21u7i1msk1bts15.png')"></div><div class="hrh-slice" style="background-image:url('https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j5uk4brm1ond1cv21u7i1msk1bts15.png')"></div><div class="hrh-slice" style="background-image:url('https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j5ukgl5j1ruv1okev5c146bujh15.png')"></div><div class="hrh-slice" style="background-image:url('https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j5ukgl5j1ruv1okev5c146bujh15.png')"></div><div class="hrh-slice" style="background-image:url('https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j5ukgl5j1ruv1okev5c146bujh15.png')"></div><div class="hrh-slice" style="background-image:url('https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j5ukgl5j1ruv1okev5c146bujh15.png')"></div><div class="hrh-slice" style="background-image:url('https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j5ukgl5j1ruv1okev5c146bujh15.png')"></div><div class="hrh-slice" style="background-image:url('https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j5ukgl5j1ruv1okev5c146bujh15.png')"></div><div class="hrh-slice" style="background-image:url('https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j5ukgl5j1ruv1okev5c146bujh15.png')"></div><div class="hrh-slice" style="background-image:url('https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j5ukgl5j1ruv1okev5c146bujh15.png')"></div><div class="hrh-slice" style="background-image:url('https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j8lvi6ab15m95k4db7m31kqn1a.png')"></div><div class="hrh-slice" style="background-image:url('https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j8lvi6ab15m95k4db7m31kqn1a.png')"></div><div class="hrh-slice" style="background-image:url('https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j8lvi6ab15m95k4db7m31kqn1a.png')"></div><div class="hrh-slice" style="background-image:url('https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j8lvi6ab15m95k4db7m31kqn1a.png')"></div><div class="hrh-slice" style="background-image:url('https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j8lvi6ab15m95k4db7m31kqn1a.png')"></div><div class="hrh-slice" style="background-image:url('https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j8lvi6ab15m95k4db7m31kqn1a.png')"></div><div class="hrh-slice" style="background-image:url('https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j8lvi6ab15m95k4db7m31kqn1a.png')"></div><div class="hrh-slice" style="background-image:url('https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j8lvi6ab15m95k4db7m31kqn1a.png')"></div><div class="hrh-slice" style="background-image:url('https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j11mh32115cme0rh531jd9kulr.png')"></div><div class="hrh-slice" style="background-image:url('https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j11mh32115cme0rh531jd9kulr.png')"></div><div class="hrh-slice" style="background-image:url('https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j11mh32115cme0rh531jd9kulr.png')"></div><div class="hrh-slice" style="background-image:url('https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j11mh32115cme0rh531jd9kulr.png')"></div><div class="hrh-slice" style="background-image:url('https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j11mh32115cme0rh531jd9kulr.png')"></div><div class="hrh-slice" style="background-image:url('https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j11mh32115cme0rh531jd9kulr.png')"></div><div class="hrh-slice" style="background-image:url('https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j11mh32115cme0rh531jd9kulr.png')"></div><div class="hrh-slice" style="background-image:url('https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j11mh32115cme0rh531jd9kulr.png')"></div><div class="hrh-slice" style="background-image:url('https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j11di5k71r3b1adq1g4r16lo1g3c10.png')"></div><div class="hrh-slice" style="background-image:url('https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j11di5k71r3b1adq1g4r16lo1g3c10.png')"></div><div class="hrh-slice" style="background-image:url('https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j11di5k71r3b1adq1g4r16lo1g3c10.png')"></div><div class="hrh-slice" style="background-image:url('https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j11di5k71r3b1adq1g4r16lo1g3c10.png')"></div><div class="hrh-slice" style="background-image:url('https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j11di5k71r3b1adq1g4r16lo1g3c10.png')"></div><div class="hrh-slice" style="background-image:url('https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j11di5k71r3b1adq1g4r16lo1g3c10.png')"></div><div class="hrh-slice" style="background-image:url('https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j11di5k71r3b1adq1g4r16lo1g3c10.png')"></div><div class="hrh-slice" style="background-image:url('https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j11di5k71r3b1adq1g4r16lo1g3c10.png')"></div><div class="hrh-slice" style="background-image:url('https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j1ir5bc2bv41m74s611npf18m6c.png')"></div><div class="hrh-slice" style="background-image:url('https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j1ir5bc2bv41m74s611npf18m6c.png')"></div><div class="hrh-slice" style="background-image:url('https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j1ir5bc2bv41m74s611npf18m6c.png')"></div><div class="hrh-slice" style="background-image:url('https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j1ir5bc2bv41m74s611npf18m6c.png')"></div><div class="hrh-slice" style="background-image:url('https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j1ir5bc2bv41m74s611npf18m6c.png')"></div><div class="hrh-slice" style="background-image:url('https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j1ir5bc2bv41m74s611npf18m6c.png')"></div><div class="hrh-slice" style="background-image:url('https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j1ir5bc2bv41m74s611npf18m6c.png')"></div><div class="hrh-slice" style="background-image:url('https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j1ir5bc2bv41m74s611npf18m6c.png')"></div><div class="hrh-slice" style="background-image:url('https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j5uk4brm1ond1cv21u7i1msk1bts15.png')"></div><div class="hrh-slice" style="background-image:url('https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j5uk4brm1ond1cv21u7i1msk1bts15.png')"></div><div class="hrh-slice" style="background-image:url('https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j5uk4brm1ond1cv21u7i1msk1bts15.png')"></div><div class="hrh-slice" style="background-image:url('https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j5uk4brm1ond1cv21u7i1msk1bts15.png')"></div><div class="hrh-slice" style="background-image:url('https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j5uk4brm1ond1cv21u7i1msk1bts15.png')"></div><div class="hrh-slice" style="background-image:url('https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j5uk4brm1ond1cv21u7i1msk1bts15.png')"></div><div class="hrh-slice" style="background-image:url('https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j5uk4brm1ond1cv21u7i1msk1bts15.png')"></div><div class="hrh-slice" style="background-image:url('https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j5uk4brm1ond1cv21u7i1msk1bts15.png')"></div><div class="hrh-slice" style="background-image:url('https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j5ukgl5j1ruv1okev5c146bujh15.png')"></div><div class="hrh-slice" style="background-image:url('https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j5ukgl5j1ruv1okev5c146bujh15.png')"></div><div class="hrh-slice" style="background-image:url('https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j5ukgl5j1ruv1okev5c146bujh15.png')"></div><div class="hrh-slice" style="background-image:url('https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j5ukgl5j1ruv1okev5c146bujh15.png')"></div><div class="hrh-slice" style="background-image:url('https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j5ukgl5j1ruv1okev5c146bujh15.png')"></div><div class="hrh-slice" style="background-image:url('https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j5ukgl5j1ruv1okev5c146bujh15.png')"></div><div class="hrh-slice" style="background-image:url('https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j5ukgl5j1ruv1okev5c146bujh15.png')"></div><div class="hrh-slice" style="background-image:url('https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j5ukgl5j1ruv1okev5c146bujh15.png')"></div><div class="hrh-slice" style="background-image:url('https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j8lvi6ab15m95k4db7m31kqn1a.png')"></div><div class="hrh-slice" style="background-image:url('https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j8lvi6ab15m95k4db7m31kqn1a.png')"></div><div class="hrh-slice" style="background-image:url('https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j8lvi6ab15m95k4db7m31kqn1a.png')"></div><div class="hrh-slice" style="background-image:url('https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j8lvi6ab15m95k4db7m31kqn1a.png')"></div><div class="hrh-slice" style="background-image:url('https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j8lvi6ab15m95k4db7m31kqn1a.png')"></div><div class="hrh-slice" style="background-image:url('https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j8lvi6ab15m95k4db7m31kqn1a.png')"></div><div class="hrh-slice" style="background-image:url('https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j8lvi6ab15m95k4db7m31kqn1a.png')"></div><div class="hrh-slice" style="background-image:url('https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j8lvi6ab15m95k4db7m31kqn1a.png')"></div><div class="hrh-slice" style="background-image:url('https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j11mh32115cme0rh531jd9kulr.png')"></div><div class="hrh-slice" style="background-image:url('https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j11mh32115cme0rh531jd9kulr.png')"></div><div class="hrh-slice" style="background-image:url('https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j11mh32115cme0rh531jd9kulr.png')"></div><div class="hrh-slice" style="background-image:url('https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j11mh32115cme0rh531jd9kulr.png')"></div><div class="hrh-slice" style="background-image:url('https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j11mh32115cme0rh531jd9kulr.png')"></div><div class="hrh-slice" style="background-image:url('https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j11mh32115cme0rh531jd9kulr.png')"></div><div class="hrh-slice" style="background-image:url('https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j11mh32115cme0rh531jd9kulr.png')"></div><div class="hrh-slice" style="background-image:url('https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j11mh32115cme0rh531jd9kulr.png')"></div><div class="hrh-slice" style="background-image:url('https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j11di5k71r3b1adq1g4r16lo1g3c10.png')"></div><div class="hrh-slice" style="background-image:url('https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j11di5k71r3b1adq1g4r16lo1g3c10.png')"></div><div class="hrh-slice" style="background-image:url('https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j11di5k71r3b1adq1g4r16lo1g3c10.png')"></div><div class="hrh-slice" style="background-image:url('https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j11di5k71r3b1adq1g4r16lo1g3c10.png')"></div><div class="hrh-slice" style="background-image:url('https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j11di5k71r3b1adq1g4r16lo1g3c10.png')"></div><div class="hrh-slice" style="background-image:url('https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j11di5k71r3b1adq1g4r16lo1g3c10.png')"></div><div class="hrh-slice" style="background-image:url('https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j11di5k71r3b1adq1g4r16lo1g3c10.png')"></div><div class="hrh-slice" style="background-image:url('https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j11di5k71r3b1adq1g4r16lo1g3c10.png')"></div><div class="hrh-slice" style="background-image:url('https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j1ir5bc2bv41m74s611npf18m6c.png')"></div><div class="hrh-slice" style="background-image:url('https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j1ir5bc2bv41m74s611npf18m6c.png')"></div><div class="hrh-slice" style="background-image:url('https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j1ir5bc2bv41m74s611npf18m6c.png')"></div><div class="hrh-slice" style="background-image:url('https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j1ir5bc2bv41m74s611npf18m6c.png')"></div><div class="hrh-slice" style="background-image:url('https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j1ir5bc2bv41m74s611npf18m6c.png')"></div><div class="hrh-slice" style="background-image:url('https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j1ir5bc2bv41m74s611npf18m6c.png')"></div><div class="hrh-slice" style="background-image:url('https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j1ir5bc2bv41m74s611npf18m6c.png')"></div><div class="hrh-slice" style="background-image:url('https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j1ir5bc2bv41m74s611npf18m6c.png')"></div></div></div></div></div><div class="hrh-count" id="hrhCount"><span class="hrh-fade" style="display:block">( 6 products )</span></div><div class="hrh-grid" id="hrhGrid"><div class="hrh-card"><div class="hrh-card-img"><img src="https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j1ir5bc2bv41m74s611npf18m6c.png" alt="Virtual Skills Master" loading="lazy" draggable="false"></div><div class="hrh-cap" style="opacity:0"><span>Virtual Skills Master</span><span>1/6</span></div></div><div class="hrh-card"><div class="hrh-card-img"><img src="https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j11di5k71r3b1adq1g4r16lo1g3c10.png" alt="Virtual Skills Master" loading="lazy" draggable="false"></div><div class="hrh-cap" style="opacity:0"><span>Virtual Skills Master</span><span>2/6</span></div></div><div class="hrh-card"><div class="hrh-card-img"><img src="https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j11mh32115cme0rh531jd9kulr.png" alt="Virtual Skills Master" loading="lazy" draggable="false"></div><div class="hrh-cap" style="opacity:0"><span>Virtual Skills Master</span><span>3/6</span></div></div><div class="hrh-card"><div class="hrh-card-img"><img src="https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j8lvi6ab15m95k4db7m31kqn1a.png" alt="Virtual Skills Master" loading="lazy" draggable="false"></div><div class="hrh-cap" style="opacity:0"><span>Virtual Skills Master</span><span>4/6</span></div></div><div class="hrh-card"><div class="hrh-card-img"><img src="https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j5ukgl5j1ruv1okev5c146bujh15.png" alt="Virtual Skills Master" loading="lazy" draggable="false"></div><div class="hrh-cap" style="opacity:0"><span>Virtual Skills Master</span><span>5/6</span></div></div><div class="hrh-card"><div class="hrh-card-img"><img src="https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j5uk4brm1ond1cv21u7i1msk1bts15.png" alt="Virtual Skills Master" loading="lazy" draggable="false"></div><div class="hrh-cap" style="opacity:0"><span>Virtual Skills Master</span><span>6/6</span></div></div></div><div class="hrh-foot" id="hrhFoot"><p class="hrh-bio hrh-fade">Coaching sessions, courses and ready-to-use business templates from Virtual Skills Master.</p><span class="hrh-hint hrh-fade">Scroll</span></div></div></section><script>
+(function(){
+var reduced=typeof window.matchMedia==='function'&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+var root=document.getElementById('hrhRoot'),stage=document.getElementById('hrhStage'),view=document.getElementById('hrhView'),
+group=document.getElementById('hrhGroup'),screw=document.getElementById('hrhScrew'),l1=document.getElementById('hrhL1'),
+l2=document.getElementById('hrhL2'),port=document.getElementById('hrhPort'),countEl=document.getElementById('hrhCount'),
+foot=document.getElementById('hrhFoot'),grid=document.getElementById('hrhGrid');
+root.style.height='calc(100svh * 6)';
+var slices=Array.prototype.slice.call(screw.children),cards=Array.prototype.slice.call(grid.children);
+var n=12,S=4;
+var clamp01=function(v){return v<0?0:v>1?1:v};
+var seg=function(p,a,b){return clamp01((p-a)/(b-a))};
+var easeOut=function(t){return 1-Math.pow(1-t,3)};
+var easeInOut=function(t){return t<0.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2};
+var easeSine=function(t){return 0.5-0.5*Math.cos(Math.PI*t)};
+var PHASE={bio:[0,0.06],split:[0.08,0.36],helix:[0.02,0.62],grid:[0.53,0.63],gridStagger:0.026,gridScroll:[0.8,1],calmOut:[0.04,0.2],calmIn:[0.42,0.58]};
+var HELIX={perTurn:7,slices:4,pitch:1.34,tiltZ:-17,tiltX:-9};
+var headline=function(p){var t=easeInOut(seg(p,PHASE.split[0],PHASE.split[1]));return {l1:t,l2:-t,gone:t>=1}};
+var helixFn=function(p){var t=seg(p,PHASE.helix[0],PHASE.helix[1]);return {rise:easeSine(t)*0.35+t*0.65,spin:-0.85*Math.PI+t*2.1*Math.PI,t:t}};
+var gridCard=function(p,i){var a=PHASE.grid[0]+i*PHASE.gridStagger;return easeOut(seg(p,a,a+(PHASE.grid[1]-PHASE.grid[0])))};
+var gridScroll=function(p){return easeInOut(seg(p,PHASE.gridScroll[0],PHASE.gridScroll[1]))};
+var px=function(v){return v.toFixed(2)+'px'};
+var L={W:0,H:0,R:0,cw:0,ch:0,pitch:0,dTheta:0,persp:0,zHead:0,cols:3,slot:[],tw:0,th:0,gridH:0,top:0,g:0};
+function layout(){
+var W=stage.clientWidth,H=stage.clientHeight;
+if(!W||!H)return;
+L.W=W;L.H=H;
+var mobile=W<720;
+var g=parseFloat(getComputedStyle(foot).paddingLeft)||24;
+L.g=g;
+var U=Math.max(Math.min(W,H*1.6),H*0.62);
+L.cw=U*0.4;L.ch=L.cw/1.5;L.dTheta=(Math.PI*2)/HELIX.perTurn;L.R=L.cw/L.dTheta;L.pitch=L.ch*HELIX.pitch;L.persp=U*1.05;
+view.style.perspective=px(L.persp);
+var sw=2*L.R*Math.sin(L.dTheta/S/2);
+var dy=(L.pitch*(L.dTheta/S))/(Math.PI*2);
+var skew=(Math.atan2(dy,sw)*180)/Math.PI;
+for(var k=0;k<slices.length;k++){
+var back=k%2,i=Math.floor(k/(2*S)),j=Math.floor(k/2)%S;
+var a=i*L.dTheta+(j+0.5)*(L.dTheta/S);
+var y=-(L.pitch*a)/(Math.PI*2);
+var el=slices[k];
+el.style.width=px(sw+2);el.style.height=px(L.ch);
+el.style.backgroundSize=px(sw*S)+' '+px(L.ch);
+el.style.backgroundPosition=px(1-(back?S-1-j:j)*sw)+' 0px';
+el.style.transform='rotateY('+((a*180)/Math.PI).toFixed(3)+'deg) translate3d('+px(-sw/2-1)+','+px(y-L.ch/2+dy/2)+','+px(L.R)+') skewY('+(-skew).toFixed(3)+'deg)'+(back?' translateX('+px(sw+2)+') rotateY(180deg)':'');
+}
+L.zHead=-L.R*0.45;
+var s=L.persp/(L.persp-L.zHead);
+l1.style.fontSize='100px';l2.style.fontSize='100px';
+var w1=l1.offsetWidth,w2=l2.offsetWidth;
+var cap=0.86,base=0.925;
+var lead1=l1.querySelector('[data-lead]');
+var o2=lead1?lead1.offsetWidth/100:0.5;
+var pw=cap*0.8,gap=0.06,lg=cap*0.1;
+var bw=Math.max(w1/100+gap+pw,o2+w2/100);
+var bh=cap*2+lg;
+var f=Math.min((mobile?0.9:0.8)*W/bw,(mobile?0.36:0.47)*H/bh);
+var capH=cap*f;
+var left=-(bw*f)/2+(mobile?0:W*0.015);
+var topY=H*(mobile?-0.08:-0.06)-(bh*f)/2;
+function place(el,x,capTop){el.style.fontSize=px(f/s);el.dataset.x=String(x/s);el.dataset.y=String((capTop-base*f+capH)/s);}
+place(l1,left,topY);place(l2,left+o2*f,topY+capH+lg*f);
+port.style.width=px((pw*f)/s);port.style.height=px(capH/s);
+port.dataset.x=String((left+(w1/100+gap)*f)/s);port.dataset.y=String(topY/s);
+var ch=countEl.offsetHeight;
+var baseline2=topY+capH*2+lg*f;
+if(mobile){countEl.style.left=px(W/2+left);countEl.style.top=px(H/2+baseline2+22);}
+else{countEl.style.left=px(W/2+left);countEl.style.top=px(H/2+baseline2-ch);}
+var cols=mobile?2:3;
+var gx=mobile?12:Math.round(g*0.9),gy=mobile?22:Math.round(g*1.2);
+L.cols=cols;
+L.tw=(W-2*g-(cols-1)*gx)/cols;
+L.th=L.tw/1.5;
+var capRow=22;
+var rows=Math.ceil(cards.length/cols);
+L.gridH=rows*(L.th+capRow)+(rows-1)*gy;
+L.top=(mobile?12:g*0.6);
+L.slot=cards.map(function(_,i){return {x:g+(i%cols)*(L.tw+gx),y:Math.floor(i/cols)*(L.th+capRow+gy)}});
+cards.forEach(function(c){
+var img=c.firstElementChild;
+img.style.width=px(L.tw);img.style.height=px(L.th);
+c.style.width=px(L.tw);
+});
+draw(true);
+}
+var cur=0,goal=0;
+var shade=new Float32Array(slices.length).fill(-1);
+function draw(force){
+var p=cur,W=L.W,H=L.H;
+if(!W)return;
+var calm=reduced;
+var hd=headline(p);
+var out=calm?1-seg(p,PHASE.calmOut[0],PHASE.calmOut[1]):1;
+var shift=W*0.95,z=L.zHead,s=L.persp/(L.persp-z);
+function setHead(el,dx){
+var x=Number(el.dataset.x)+dx/s,y=Number(el.dataset.y);
+el.style.transform='translate3d('+px(x)+','+px(y)+','+px(z)+')';
+el.style.opacity=calm?String(out):(hd.gone?'0':'1');
+}
+setHead(l1,calm?0:hd.l1*shift);
+setHead(port,calm?0:hd.l1*shift);
+setHead(l2,calm?0:hd.l2*shift);
+var bioT=calm?1-out:seg(p,PHASE.bio[0],PHASE.bio[1]);
+foot.style.opacity=String(1-bioT);
+foot.style.transform='translateY('+px(bioT*40)+')';
+var cT=calm?1-out:seg(p,PHASE.split[0],PHASE.split[0]+0.08);
+countEl.style.opacity=String(1-cT);
+countEl.style.transform='translateX('+px(-cT*30)+')';
+var hx=helixFn(p);
+if(calm||hx.t<=0||hx.t>=1){group.style.visibility='hidden';}
+else{
+group.style.visibility='visible';
+var span=(L.pitch*((n-1)*L.dTheta))/(Math.PI*2);
+var reach=H/2+span/2+L.ch*1.6;
+var rise=reach-hx.rise*2*reach;
+var phi=hx.spin;
+var screwY=-(L.pitch*phi)/(Math.PI*2);
+var centre=-(span/2)+screwY;
+group.style.transform='translate3d('+px(-W*0.04)+','+px(rise-centre)+','+px(-L.R)+') rotateZ('+HELIX.tiltZ+'deg) rotateX('+HELIX.tiltX+'deg)';
+screw.style.transform='rotateY('+((phi*180)/Math.PI).toFixed(3)+'deg) translateY('+px(screwY)+')';
+for(var k=0;k<slices.length;k++){
+var i=Math.floor(k/(2*S)),j=Math.floor(k/2)%S;
+var a=i*L.dTheta+(j+0.5)*(L.dTheta/S)+phi;
+var c=k%2?-Math.cos(a):Math.cos(a);
+if(c<-0.05)continue;
+var b=0.66+0.34*Math.max(0,c);
+if(force||Math.abs(b-shade[k])>0.015){shade[k]=b;slices[k].style.filter='brightness('+b.toFixed(3)+')';}
+}
+}
+var scrollY=gridScroll(p);
+var avail=H-L.top-L.g;
+var landY=H*0.4;
+var endY=L.gridH<=avail?L.top+(avail-L.gridH)/2:H-L.g-L.gridH;
+var baseY=landY+(endY-landY)*scrollY;
+for(var i=0;i<cards.length;i++){
+var el=cards[i],slot=L.slot[i];
+var t=calm?seg(p,PHASE.calmIn[0],PHASE.calmIn[1]):gridCard(p,i);
+if(t<=0){el.style.opacity='0';continue;}
+var img=el.firstElementChild,cap=el.lastElementChild;
+if(calm){
+el.style.opacity=String(t);
+el.style.transform='translate('+px(slot.x)+','+px(baseY+slot.y)+')';
+img.style.width=px(L.tw);img.style.height=px(L.th);
+cap.style.opacity='1';continue;
+}
+var kk=1-t;
+var grow=1+0.4*kk;
+var w=L.tw*grow,h=L.th*grow;
+var row=Math.floor(i/L.cols),col=i%L.cols;
+var sx=slot.x-(w-L.tw)/2,sy=baseY+slot.y;
+var fromX=sx,fromY=sy;
+if(row>0)fromY=H+h*0.1;
+else if(col===0)fromX=-w*1.05;
+else if(col===L.cols-1)fromX=W+w*0.05;
+else fromY=-h*1.05;
+var x=sx+(fromX-sx)*kk,y=sy+(fromY-sy)*kk;
+img.style.width=px(w);img.style.height=px(h);
+el.style.width=px(w);
+el.style.opacity=String(Math.min(1,t*3));
+img.style.filter=kk>0.01?'blur('+(kk*7).toFixed(2)+'px)':'';
+el.style.transform='translate('+px(x)+','+px(y)+') perspective('+px(L.persp)+') rotateX('+(kk*16).toFixed(2)+'deg)';
+cap.style.opacity=String(seg(t,0.8,1));
+}
+}
+function target(){var r=root.getBoundingClientRect();var run=r.height-stage.offsetHeight;return run>0?clamp01(-r.top/run):0;}
+var AUTO={play:10000,hold:2400,rewind:3400,rest:1600};
+function autoProgress(ms){var cycle=AUTO.play+AUTO.hold+AUTO.rewind+AUTO.rest;var t=ms%cycle;
+if(t<AUTO.play)return easeInOut(t/AUTO.play);
+t-=AUTO.play;if(t<AUTO.hold)return 1;
+t-=AUTO.hold;if(t<AUTO.rewind)return 1-easeInOut(t/AUTO.rewind);
+return 0;}
+var auto=!reduced&&target()<0.002,autoT0=-1,INTRO=400;
+function stop(){if(!auto)return;auto=false;goal=target();}
+var raf=0,last=performance.now(),start=last;
+function tick(now){
+var dt=Math.min(64,now-last);last=now;
+if(auto){if(now-start>INTRO){if(autoT0<0)autoT0=now;goal=autoProgress(now-autoT0);}else goal=0;}
+else goal=target();
+if(reduced)cur=goal;
+else{var k=1-Math.exp(-dt/(auto?40:110));cur+=(goal-cur)*k;if(Math.abs(goal-cur)<0.00005)cur=goal;}
+draw();
+raf=visible?requestAnimationFrame(tick):0;
+}
+var visible=true;
+var io=new IntersectionObserver(function(es){visible=es[es.length-1].isIntersecting;if(visible&&!raf){last=performance.now();raf=requestAnimationFrame(tick);}});
+io.observe(root);
+window.addEventListener('wheel',stop,{passive:true});
+window.addEventListener('touchstart',stop,{passive:true});
+window.addEventListener('keydown',stop);
+window.addEventListener('scroll',function(){if(auto&&Math.abs(target())>0.002)stop();},{passive:true});
+var ro=new ResizeObserver(function(){layout();});
+ro.observe(stage);
+var booted=false;
+function boot(){
+if(booted)return;
+booted=true;
+layout();
+cur=auto?0:target();
+draw(true);
+root.setAttribute('data-ready','true');
+raf=requestAnimationFrame(tick);
+}
+boot();
+if(typeof document!=='undefined'&&document.fonts&&document.fonts.load){
+Promise.all([document.fonts.load("400 100px Anton"),document.fonts.load("700 13px 'Inter Tight'")]).catch(function(){}).then(function(){layout();});
+}
+})();
+</script><section id="products"><div class="wrap"><div class="sec-head"><span class="tag">The collection</span><h2>Featured products</h2></div><div class="grid"><div class="card"><div class="imgw"><div class="pz"><img src="https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j1ir5bc2bv41m74s611npf18m6c.png" alt="Coaching Sessions with Erin or Sharon" loading="lazy" draggable="false" onerror="this.closest('.imgw').style.display='none'"></div></div><div class="body"><h3>Coaching Sessions with Erin or Sharon</h3><div class="price">From $250.00</div><a class="get" href="https://payhip.com/VirtualSkillsMaster/" target="_blank" rel="noopener">Get it on Payhip</a></div></div><div class="card"><div class="imgw"><div class="pz"><img src="https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j11di5k71r3b1adq1g4r16lo1g3c10.png" alt="Getting Started with Asana: Organizing Your Work Efficiently" loading="lazy" draggable="false" onerror="this.closest('.imgw').style.display='none'"></div></div><div class="body"><h3>Getting Started with Asana: Organizing Your Work Efficiently</h3><div class="price">$197.00</div><a class="get" href="https://payhip.com/VirtualSkillsMaster/" target="_blank" rel="noopener">Get it on Payhip</a></div></div><div class="card"><div class="imgw"><div class="pz"><img src="https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j11mh32115cme0rh531jd9kulr.png" alt="Checklist for New Client Onboarding" loading="lazy" draggable="false" onerror="this.closest('.imgw').style.display='none'"></div></div><div class="body"><h3>Checklist for New Client Onboarding</h3><div class="price">$15.00</div><a class="get" href="https://payhip.com/VirtualSkillsMaster/" target="_blank" rel="noopener">Get it on Payhip</a></div></div><div class="card"><div class="imgw"><div class="pz"><img src="https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j8lvi6ab15m95k4db7m31kqn1a.png" alt="Template for Work for Hire Independent Contractor Agreement" loading="lazy" draggable="false" onerror="this.closest('.imgw').style.display='none'"></div></div><div class="body"><h3>Template for Work for Hire Independent Contractor Agreement</h3><div class="price">$15.00</div><a class="get" href="https://payhip.com/VirtualSkillsMaster/" target="_blank" rel="noopener">Get it on Payhip</a></div></div><div class="card"><div class="imgw"><div class="pz"><img src="https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j5ukgl5j1ruv1okev5c146bujh15.png" alt="The Ultimate Lead Nurturing and Sales Conversion Course" loading="lazy" draggable="false" onerror="this.closest('.imgw').style.display='none'"></div></div><div class="body"><h3>The Ultimate Lead Nurturing and Sales Conversion Course</h3><div class="price">$97.00</div><a class="get" href="https://payhip.com/VirtualSkillsMaster/" target="_blank" rel="noopener">Get it on Payhip</a></div></div><div class="card"><div class="imgw"><div class="pz"><img src="https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1j5uk4brm1ond1cv21u7i1msk1bts15.png" alt="One Page Business Plan Summary" loading="lazy" draggable="false" onerror="this.closest('.imgw').style.display='none'"></div></div><div class="body"><h3>One Page Business Plan Summary</h3><div class="price">$15.00</div><a class="get" href="https://payhip.com/VirtualSkillsMaster/" target="_blank" rel="noopener">Get it on Payhip</a></div></div></div></div></section><section class="about" id="about"><div class="wrap"><div class="sec-head"><span class="tag">Why us</span><h2>About Virtual Skills Master</h2></div><p>Virtual Skills Master helps founders and freelancers work smarter: 1:1 coaching, practical courses and professional templates you can use today.</p></div></section><section class="cta-band"><h2>Ready to get started?</h2><p>Browse the full collection on the official store and grab your copy today.</p><a class="btn-primary" href="https://payhip.com/VirtualSkillsMaster/" target="_blank" rel="noopener">Go to the store</a></section><footer>Virtual Skills Master &middot; Official concept storefront</footer><a class="fab" href="https://payhip.com/VirtualSkillsMaster" target="_blank" rel="noopener" aria-label="Contact"><svg viewBox="0 0 24 24"><path d="M20 2H4a2 2 0 0 0-2 2v18l4-4h14a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2zm0 14H6l-2 2V4h16z"/></svg></a><div class="badge">Concept Preview &mdash; Designed by Wellyson</div><script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script><script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script><script>
+// smooth scroll (Lenis) with graceful fallback
+try{if(typeof Lenis!=='undefined'){const lenis=new Lenis({lerp:.09});function raf(t){lenis.raf(t);requestAnimationFrame(raf)}requestAnimationFrame(raf)}}catch(e){}
+// stagger hero words
+document.querySelectorAll('.hero h1 .word,.tgh-h1 .word,.svh-h1 .word').forEach((w,i)=>w.style.animationDelay=(.15+i*.09)+'s');
+// GSAP scroll effects, fallback to IntersectionObserver
+if(typeof gsap!=='undefined'&&typeof ScrollTrigger!=='undefined'){
+gsap.registerPlugin(ScrollTrigger);
+gsap.to('.b1',{yPercent:60,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
+gsap.to('.b2',{yPercent:-45,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
+document.querySelectorAll('.sec-head').forEach(h=>{gsap.from(h.children,{y:34,opacity:0,duration:.8,stagger:.12,ease:'power3.out',scrollTrigger:{trigger:h,start:'top 82%'}})});
+document.querySelectorAll('.sec-head h2').forEach(h=>{
+if(!h.dataset.split){h.dataset.split='1';h.innerHTML=h.textContent.split('').map(ch=>ch===' '?' ':'<span class="ch" style="display:inline-block">'+ch+'</span>').join('')}
+gsap.from(h.querySelectorAll('.ch'),{y:26,opacity:0,rotateX:-50,duration:.6,stagger:.025,ease:'power3.out',scrollTrigger:{trigger:h,start:'top 85%'}});
+});
+gsap.set('.card',{opacity:0,y:30});
+ScrollTrigger.batch('.card',{start:'top 88%',onEnter:els=>{gsap.to(els,{opacity:1,y:0,duration:.7,stagger:.09,ease:'power3.out',overwrite:true});els.forEach((el,i)=>gsap.from(el.querySelectorAll('.body h3,.price,.get'),{y:16,opacity:0,duration:.55,stagger:.08,delay:.15+i*.09,ease:'power3.out'}))}});
+gsap.utils.toArray('.card .pz').forEach(pz=>{gsap.fromTo(pz,{yPercent:-5},{yPercent:5,ease:'none',scrollTrigger:{trigger:pz.closest('.card'),start:'top bottom',end:'bottom top',scrub:true}})});
+gsap.from('.about .wrap > *',{y:30,opacity:0,duration:.8,stagger:.12,ease:'power3.out',scrollTrigger:{trigger:'.about',start:'top 78%'}});
+gsap.from('footer',{y:22,opacity:0,duration:.8,ease:'power3.out',scrollTrigger:{trigger:'footer',start:'top 96%'}});
+gsap.from('nav',{y:-46,opacity:0,duration:.7,ease:'power3.out',delay:.05});
+gsap.from('.about p',{y:30,opacity:0,duration:.9,ease:'power3.out',scrollTrigger:{trigger:'.about',start:'top 75%'}});
+gsap.from('.cta-band > *',{y:36,opacity:0,duration:.8,stagger:.14,ease:'power3.out',scrollTrigger:{trigger:'.cta-band',start:'top 78%'}});
+}else{
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.card').forEach((c,i)=>{c.style.transitionDelay=(i%3*80)+'ms';io.observe(c)});
+}
+// animated cursor (fine pointers only)
+(function(){var d=document.querySelector('.cur-d'),r=document.querySelector('.cur-r');if(!d||!window.matchMedia('(hover:hover) and (pointer:fine)').matches)return;var x=innerWidth/2,y=innerHeight/2,rx=x,ry=y;addEventListener('mousemove',e=>{x=e.clientX;y=e.clientY});(function loop(){rx+=(x-rx)*.16;ry+=(y-ry)*.16;d.style.transform='translate('+(x-4)+'px,'+(y-4)+'px)';r.style.transform='translate('+(rx-r.offsetWidth/2)+'px,'+(ry-r.offsetHeight/2)+'px)';requestAnimationFrame(loop)})();document.querySelectorAll('a,button,.card').forEach(el=>{el.addEventListener('mouseenter',()=>document.body.classList.add('cur-big'));el.addEventListener('mouseleave',()=>document.body.classList.remove('cur-big'))})})();
+// anti-copy protections
+document.addEventListener('contextmenu',e=>e.preventDefault());
+document.addEventListener('selectstart',e=>{if(!e.target.closest('input,textarea'))e.preventDefault()});
+document.addEventListener('copy',e=>e.preventDefault());
+document.addEventListener('keydown',e=>{const k=e.key.toLowerCase();if(e.key==='F12'||(e.ctrlKey&&e.shiftKey&&['i','j','c'].includes(k))||(e.ctrlKey&&['u','s'].includes(k))){e.preventDefault();e.stopPropagation()}});
+document.addEventListener('dragstart',e=>e.preventDefault());
+</script></body></html>
